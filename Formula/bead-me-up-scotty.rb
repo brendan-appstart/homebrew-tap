@@ -1,8 +1,8 @@
 class BeadMeUpScotty < Formula
   desc "Local web UI for the beads (bd) issue tracker"
   homepage "https://beadmeupscotty.com"
-  url "https://github.com/brendan-appstart/bead-me-up-scotty/archive/refs/tags/v0.4.0.tar.gz"
-  sha256 "6f35d574b0d939f688fe1d6ce9e1b1dd083165198154c223b02905396f8c1ebf"
+  url "https://github.com/brendan-appstart/bead-me-up-scotty/archive/refs/tags/v0.5.0.tar.gz"
+  sha256 "75db8dfd1cfc1eaebcf6b214cd30cc09a2b64dfc561ac1b41754dd75aef056f3"
   license "MIT"
   head "https://github.com/brendan-appstart/bead-me-up-scotty.git", branch: "main"
 
